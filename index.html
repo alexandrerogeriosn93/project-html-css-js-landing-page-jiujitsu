@@ -1,9 +1,9 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Jiu-Jitsu</title>
+    <title>Jiu-Jitsu | A Arte Suave</title>
     <link rel="icon" href="assets/img/favicon.ico" />
     <link rel="stylesheet" href="assets/css/styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,6 +19,187 @@
     <script src="assets/js/scripts.js" defer></script>
   </head>
   <body>
-    <h1>Jiu-Jitsu</h1>
+    <!-- Header e Menu -->
+    <header class="header">
+      <div class="container header-container">
+        <a href="#" class="logo">BJJ Lifestyle</a>
+        
+        <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">
+          <i class="bi bi-moon-fill" id="theme-icon"></i>
+        </button>
+        
+        <button class="mobile-menu-btn" aria-label="Abrir Menu">
+          <i class="bi bi-list"></i>
+        </button>
+
+        <nav class="nav-menu">
+          <ul class="nav-list">
+            <li><a href="#introducao" class="nav-link">Introdução</a></li>
+            <li class="dropdown">
+              <a href="#faixas" class="nav-link">Faixas <i class="bi bi-chevron-down"></i></a>
+              <ul class="dropdown-menu">
+                <li><a href="#faixa-branca">Branca</a></li>
+                <li><a href="#faixa-azul">Azul</a></li>
+                <li><a href="#faixa-roxa">Roxa</a></li>
+                <li><a href="#faixa-marrom">Marrom</a></li>
+                <li><a href="#faixa-preta">Preta</a></li>
+                <li><a href="#faixa-coral">Coral</a></li>
+                <li><a href="#faixa-vermelha">Vermelha</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Banner / Slider -->
+      <section class="banner-slider">
+        <div class="slider-wrapper">
+          <div class="slide active">
+            <img src="assets/img/jiu_jitsu_1.png" alt="A Arte Suave">
+            <div class="slide-caption">
+              <h2>A Arte Suave</h2>
+              <p>Disciplina, Respeito e Superação</p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="assets/img/jiu_jitsu_2.png" alt="Defesa Pessoal">
+            <div class="slide-caption">
+              <h2>Defesa Pessoal</h2>
+              <p>Técnica e alavanca superando a força</p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="assets/img/jiu_jitsu_3.png" alt="Estilo de Vida">
+            <div class="slide-caption">
+              <h2>Estilo de Vida</h2>
+              <p>Mentalidade inabalável dentro e fora do tatame</p>
+            </div>
+          </div>
+          <div class="slide">
+            <img src="assets/img/jiu_jitsu_4.png" alt="Evolução Constante">
+            <div class="slide-caption">
+              <h2>Evolução Constante</h2>
+              <p>Cada faixa uma nova jornada de conhecimento</p>
+            </div>
+          </div>
+        </div>
+        <button class="slider-btn prev" aria-label="Anterior"><i class="bi bi-chevron-left"></i></button>
+        <button class="slider-btn next" aria-label="Próximo"><i class="bi bi-chevron-right"></i></button>
+      </section>
+
+      <!-- Introdução -->
+      <section id="introducao" class="section padding-y">
+        <div class="container">
+          <div class="intro-content">
+            <h2 class="section-title">Introdução ao Jiu-Jitsu</h2>
+            <p>O Jiu-Jitsu Brasileiro (BJJ) é uma arte marcial, esporte de combate e sistema de defesa pessoal que se concentra no controle e, especialmente, na luta de solo. O objetivo principal é imobilizar o oponente e forçá-lo a desistir através de técnicas de finalização, como estrangulamentos e chaves de articulação.</p>
+            <p>Mais do que uma simples luta, o Jiu-Jitsu é frequentemente descrito como "xadrez humano". Ele ensina que uma pessoa menor e mais fraca pode se defender com sucesso de um agressor maior e mais forte através do uso adequado de alavancas e distribuição de peso e técnica.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Faixas -->
+      <section id="faixas" class="belts-section">
+        <!-- Branca -->
+        <div id="faixa-branca" class="belt-block belt-white">
+          <div class="container belt-container">
+            <div class="belt-info">
+              <h2>Faixa Branca</h2>
+              <p>O início da jornada. A faixa branca é onde o praticante começa a aprender os fundamentos do Jiu-Jitsu. O foco principal é na sobrevivência, no relaxamento sob pressão e na compreensão do posicionamento corporal básico.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Azul -->
+        <div id="faixa-azul" class="belt-block belt-blue">
+          <div class="container belt-container">
+            <div class="belt-info">
+              <h2>Faixa Azul</h2>
+              <p>A fase da experimentação. Após dominar a sobrevivência, o fixa azul absorve uma grande variedade de técnicas, desenvolvendo a própria identidade na arte. O foco muda para construir um jogo mais ofensivo e expandir o repertório.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Roxa -->
+        <div id="faixa-roxa" class="belt-block belt-purple">
+          <div class="container belt-container">
+            <div class="belt-info">
+              <h2>Faixa Roxa</h2>
+              <p>O desenvolvimento do jogo. O faixa roxa conecta diferentes posições e submissões em sequências fluidas. É a fase onde o praticante passa a usar mais estratégia, com foco em afiar técnicas específicas e desenvolver um estilo próprio.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Marrom -->
+        <div id="faixa-marrom" class="belt-block belt-brown">
+          <div class="container belt-container">
+            <div class="belt-info">
+              <h2>Faixa Marrom</h2>
+              <p>O refinamento. Com um jogo já estruturado, o praticante busca a máxima eficiência eliminando movimentos desnecessários e focando nos menores detalhes para finalizar o oponente. Prepara o atleta para os desafios da faixa preta.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Preta -->
+        <div id="faixa-preta" class="belt-block belt-black">
+          <div class="container belt-container">
+            <div class="belt-info">
+              <h2>Faixa Preta</h2>
+              <p>A maestria. Atingir a faixa preta significa um profundo nível de compreensão técnica e tática do Jiu-Jitsu. Embora pareça o fim, é considerado um novo começo onde o praticante se torna mestre, com constante aperfeiçoamento da arte e espírito.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coral -->
+        <div id="faixa-coral" class="belt-block belt-coral">
+          <div class="container belt-container">
+            <div class="belt-info">
+              <h2>Faixa Coral</h2>
+              <p>O título de Mestre. A faixa coral (vermelha e preta/vermelha e branca) representa indivíduos de altíssimo impacto na arte, alcançado após muitas décadas de dedicação como faixa preta, refletindo um estilo de vida puramente dedicado ao Jiu-Jitsu.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vermelha -->
+        <div id="faixa-vermelha" class="belt-block belt-red">
+          <div class="container belt-container">
+            <div class="belt-info">
+              <h2>Faixa Vermelha</h2>
+              <p>O pináculo. O grau máximo, o título de Grande Mestre. Concedida àqueles cuja influência profunda e inestimável ajudaram a desenvolver e espalhar a arte suave globalmente. Reservada para as verdadeiras lendas e pilares do esporte.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-col">
+          <h3>BJJ Lifestyle</h3>
+          <p>Disciplina, respeito e superação moldando mente forte e corpo são. Treine e evolua diariamente.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Navegação</h3>
+          <ul>
+            <li><a href="#introducao">Introdução</a></li>
+            <li><a href="#faixas">Sistema de Faixas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Siga-nos</h3>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 BJJ Lifestyle. Todos os direitos reservados.</p>
+      </div>
+    </footer>
   </body>
 </html>
