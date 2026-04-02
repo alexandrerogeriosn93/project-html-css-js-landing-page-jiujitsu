@@ -221,8 +221,8 @@ p {
 .banner-slider {
   position: relative;
   width: 100%;
-  height: 80vh;
-  min-height: 500px;
+  height: 60vh;
+  min-height: 350px;
   overflow: hidden;
   margin-top: 80px; /* Compensa o menu */
   background-color: #000;
@@ -306,21 +306,23 @@ p {
   background: rgba(255,255,255,0.1);
   color: #fff;
   border: 1px solid rgba(255,255,255,0.3);
-  width: 50px;
-  height: 50px;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.5rem;
+  font-size: 1.2rem;
   cursor: pointer;
   z-index: 10;
   transition: all 0.3s;
   backdrop-filter: blur(5px);
+  opacity: 0.6;
 }
 .slider-btn:hover {
   background: rgba(255,255,255,0.4);
   transform: translateY(-50%) scale(1.1);
+  opacity: 1;
 }
 .slider-btn.prev {
   left: 1rem;
@@ -603,6 +605,16 @@ p {
   }
 }
 @media (min-width: 768px) {
+  .banner-slider {
+    height: 80vh;
+    min-height: 500px;
+  }
+  .slider-btn {
+    width: 60px;
+    height: 60px;
+    font-size: 1.8rem;
+    opacity: 1;
+  }
   .slide-caption h2 {
     font-size: 4rem;
   }

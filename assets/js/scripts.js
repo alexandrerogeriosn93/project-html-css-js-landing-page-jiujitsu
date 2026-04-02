@@ -113,6 +113,37 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // --- Touch Support for Mobile ---
+  const sliderWrapper = document.querySelector('.slider-wrapper');
+  let touchStartX = 0;
+  let touchEndX = 0;
+
+  function handleGesture() {
+    if (touchEndX < touchStartX - 50) {
+      // Swiped left -> Next
+      nextSlide();
+      stopSlideShow();
+      startSlideShow();
+    }
+    if (touchEndX > touchStartX + 50) {
+      // Swiped right -> Previous
+      prevSlide();
+      stopSlideShow();
+      startSlideShow();
+    }
+  }
+
+  if (sliderWrapper) {
+    sliderWrapper.addEventListener('touchstart', (e) => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, {passive: true});
+
+    sliderWrapper.addEventListener('touchend', (e) => {
+      touchEndX = e.changedTouches[0].screenX;
+      handleGesture();
+    }, {passive: true});
+  }
+
   // Iniciar slider automaticamente
   if (slides.length > 0) {
     startSlideShow();
