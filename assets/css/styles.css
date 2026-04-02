@@ -159,7 +159,7 @@ p {
 .dropdown-menu {
   position: absolute;
   top: 100%;
-  left: 0;
+  right: 0;
   background-color: var(--card-bg);
   min-width: 200px;
   box-shadow: 0 8px 16px rgba(0,0,0,0.1);
